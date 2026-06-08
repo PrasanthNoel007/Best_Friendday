@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Final Result ❤️</h1>
+
+    <h2 id="scoreText"></h2>
+
+    <p id="resultMessage"></p>
+
+</div>
+
+<script>
+
+let score = localStorage.getItem("loveScore");
+
+document.getElementById("scoreText").innerHTML =
+"Your Love Score: " + score + "% ❤️";
+
+let msg = "";
+
+if(score > 90){
+msg = "You're completely obsessed with him 😍";
+}
+else if(score > 70){
+msg = "You love him a lot ❤️";
+}
+else if(score > 50){
+msg = "Cute couple energy detected 💕";
+}
+else{
+msg = "Still adorable together 🥰";
+}
+
+document.getElementById("resultMessage").innerHTML = msg;
+
+</script>
+
+</body>
+</html>
